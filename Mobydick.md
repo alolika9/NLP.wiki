@@ -14,6 +14,9 @@
 	      if (b.startswith('NN')):
 		i=i+1
           print (i)
+          
+          f=nltk.pos_tag(tokens)
+          tag_fd = nltk.FreqDist(tag for (word, tag) in f)
   
           len(tagged)
 
