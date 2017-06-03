@@ -9,3 +9,13 @@
           print (vocab)
 
           nltk.pos_tag(token)
+      
+          for (a,b) in tagged:
+	      if (b.startswith('NN')):
+		i=i+1
+          print (i)
+  
+          len(tagged)
+
+          fdist = i/(len(tagged))
+
