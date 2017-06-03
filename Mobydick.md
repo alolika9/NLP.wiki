@@ -17,5 +17,5 @@
   
           len(tagged)
 
-          fdist = i/(len(tagged))
+          
 
